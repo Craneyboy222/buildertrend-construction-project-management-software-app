@@ -1,0 +1,19 @@
+{
+  "subscriptionPlans": [
+    { "name": "Basic", "price": 10 },
+    { "name": "Professional", "price": 30 },
+    { "name": "Enterprise", "price": 60 }
+  ],
+  "features": [
+    "project_management",
+    "scheduling",
+    "financial_management",
+    "document_management",
+    "communication",
+    "time_tracking",
+    "bid_management",
+    "subcontractor_management",
+    "reporting",
+    "mobile_access"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "capabilities": {
+    "predictiveAnalysis": true,
+    "naturalLanguageProcessing": true,
+    "anomalyDetection": true
+  },
+  "trainingData": "s3://your-bucket-name/training-data/"
+}
